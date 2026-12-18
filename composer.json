@@ -28,6 +28,11 @@
         "phpstan": "@php vendor/bin/phpstan analyse -c phpstan.neon --level=8 --ansi bundle"
     },
     "replace": {
-        "netgen/site-installer-bundle": "*"
+        "netgen/site-installer-bundle": "self.version"
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-ibexa6": "5.0.x-dev"
+        }
     }
 }
