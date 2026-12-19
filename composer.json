@@ -10,7 +10,7 @@
     ],
     "require": {
         "php": "^8.4",
-        "ibexa/core": "~6.0.x-dev",
+        "ibexa/core": "^6.0",
         "guzzlehttp/promises": "^2.3",
         "nyholm/psr7": "^1.8"
     },
