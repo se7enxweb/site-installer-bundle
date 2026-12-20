@@ -11,7 +11,7 @@ services:
         class: Netgen\Bundle\SiteInstallerBundle\Installer\NetgenSiteInstaller
         public: false
         calls:
-            - [setInstallerDataPath, ["%kernel.project_dir%/vendor/netgen/media-site-data/netgen-media"]]
+            - [setInstallerDataPath, ["%kernel.project_dir%/vendor/se7enxweb/media-site-data/netgen-media"]]
             - [setStoragePath, [web/var/site/storage]]
         parent: ezplatform.installer.db_based_installer
         tags:
@@ -21,7 +21,7 @@ services:
         class: Netgen\Bundle\SiteInstallerBundle\Installer\NetgenSiteInstaller
         public: false
         calls:
-            - [setInstallerDataPath, ["%kernel.project_dir%/vendor/netgen/media-site-data/netgen-media-clean"]]
+            - [setInstallerDataPath, ["%kernel.project_dir%/vendor/se7enxweb/media-site-data/netgen-media-clean"]]
             - [setStoragePath, [web/var/site/storage]]
         parent: ezplatform.installer.db_based_installer
         tags:
