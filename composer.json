@@ -1,5 +1,5 @@
 {
-    "name": "netgen/site-installer-bundle",
+    "name": "se7enxweb/site-installer-bundle",
     "description": "This bundle installs various Netgen Site projects",
     "license": "GPL-2.0-only",
     "authors": [
@@ -10,14 +10,19 @@
     ],
     "require": {
         "php": "^7.4 || ^8.0",
-        "ezsystems/ezplatform-kernel": "^1.3"
+        "se7enxweb/ezplatform-kernel": "^1.3.47"
+    },
+    "replace": {
+        "netgen/site-installer-bundle": "self.version"
     },
     "autoload": {
-        "psr-4": { "Netgen\\Bundle\\SiteInstallerBundle\\": "bundle/" }
+        "psr-4": {
+            "Netgen\\Bundle\\SiteInstallerBundle\\": "bundle/"
+        }
     },
     "extra": {
         "branch-alias": {
-            "dev-master": "2.1.x-dev"
+            "dev-2.1": "2.1.x-dev"
         }
     }
 }
