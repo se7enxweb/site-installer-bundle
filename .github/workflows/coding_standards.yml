@@ -18,6 +18,9 @@ jobs:
         with:
           repository: netgen/coding-standard
           path: vendor/netgen/coding-standard
-      - uses: docker://oskarstark/php-cs-fixer-ga
+      - uses: shivammathur/setup-php@v2
         with:
-          args: --diff --dry-run
+          php-version: '8.4'
+          coverage: none
+          tools: php-cs-fixer:3.95.33
+      - run: php-cs-fixer fix --diff --dry-run
